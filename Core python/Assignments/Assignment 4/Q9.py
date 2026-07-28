@@ -1,0 +1,10 @@
+# WAP to print all numbers in a range divisible by a given number.
+
+num = int(input("Enter the number divisible by: "))
+ran = int(input("Enter the range upto: "))
+
+for i in range(1, ran+1):
+  
+  if(i%num==0):
+
+    print(i)
